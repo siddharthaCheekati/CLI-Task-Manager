@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cli-task-manager"
+version = "1.0.0"
+description = "A command-line task manager built with Python"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+taskmanager = "task_manager:main"
+
+[tool.setuptools]
+py-modules = ["task_manager"]
